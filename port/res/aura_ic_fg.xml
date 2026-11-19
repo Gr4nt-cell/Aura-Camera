@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Aura: a glowing ring around a lens -->
+    <path android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" android:strokeWidth="4" android:strokeColor="#FFFFD23F" android:fillColor="#00000000" />
+    <path android:pathData="M54,39a15,15 0,1 1,0 30a15,15 0,1 1,0 -30z" android:fillColor="#FF2A2F3A" />
+    <path android:pathData="M54,45a9,9 0,1 1,0 18a9,9 0,1 1,0 -18z" android:fillColor="#FF0B0D12" />
+    <path android:pathData="M50,48a3,3 0,1 1,0 6a3,3 0,1 1,0 -6z" android:fillColor="#99FFFFFF" />
+</vector>
